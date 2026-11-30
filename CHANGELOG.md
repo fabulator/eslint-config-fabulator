@@ -1,6 +1,22 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.0.4 (2026-11-30)
+### Fixed
+- [cc00b39](https://github.com/fabulator/eslint-config-fabulator/commit/cc00b399a3254386461ed0d368b8c6ab8cc0643b) Disable unicorn rules (#252)
+
+* Fixed: Disable unicorn rules prefer-module and no-incorrect-template-string-interpolation
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+* Fixed: Disable more opinionated unicorn rules
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+---------
+
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## v7.0.3 (2026-11-30)
 ### Fixed
 - [38a49a3](https://github.com/fabulator/eslint-config-fabulator/commit/38a49a35a8cec1f40f77db33d89162b4824e48c1) Disable unicorn rules (#251)
