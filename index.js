@@ -107,7 +107,7 @@ const config = defineConfig([
       // it is fine
       'unicorn/no-await-expression-member': 'off',
       'unicorn/no-anonymous-default-export': 'off',
-      'unicorn/no-for-each':'off',
+      'unicorn/no-for-each': 'off',
       'unicorn/prefer-object-iterable-methods': 'off',
     },
   },
