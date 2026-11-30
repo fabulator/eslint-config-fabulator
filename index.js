@@ -122,6 +122,12 @@ const config = defineConfig([
       'unicorn/no-return-array-push': 'off',
       'unicorn/require-array-sort-compare': 'off',
       'unicorn/no-negated-array-predicate': 'off',
+      // `http://` URIs are often identifiers, not links (XML namespaces, schema URIs) – the autofix
+      // rewrites them to `https://` and breaks the output.
+      'unicorn/prefer-https': 'off',
+      // Targets Node `Buffer`/`fs` APIs but also reports `UTF-8` passed to XML, HTTP or HTML,
+      // where `UTF-8` is the correct name.
+      'unicorn/text-encoding-identifier-case': 'off',
     },
   },
   {
