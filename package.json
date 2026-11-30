@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-fabulator",
-  "version": "7.0.1",
+  "version": "7.0.2",
   "description": "Shared ESLint config for fabulator projects",
   "type": "module",
   "keywords": [
