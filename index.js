@@ -104,6 +104,8 @@ const config = defineConfig([
       'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       // Core `no-nested-ternary` is stricter (no nesting at all).
       'unicorn/no-nested-ternary': 'off',
+      // it is fine
+      'unicorn/no-await-expression-member': 'off',
     },
   },
   {
