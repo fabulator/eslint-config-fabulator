@@ -109,6 +109,7 @@ const config = defineConfig([
       'unicorn/no-anonymous-default-export': 'off',
       'unicorn/no-for-each': 'off',
       'unicorn/prefer-object-iterable-methods': 'off',
+      'unicorn/prefer-combined-guards': 'off',
     },
   },
   {
