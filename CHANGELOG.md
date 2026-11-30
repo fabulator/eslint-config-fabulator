@@ -1,6 +1,19 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.0.5 (2026-11-30)
+### Fixed
+- [26c9fa6](https://github.com/fabulator/eslint-config-fabulator/commit/26c9fa6781aa8449b906a1024260ab697b975448) Disable unicorn rules prefer-https and text-encoding-identifier-case (#253)
+
+Autofix of prefer-https rewrites XML namespace URIs to https and breaks
+output; text-encoding-identifier-case reports UTF-8 where it is correct
+(XML, HTTP, HTML).
+
+
+Claude-Session: https://claude.ai/code/session_01DQw8hyVyg6JjHvXph1RKBY
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
 ## v7.0.4 (2026-11-30)
 ### Fixed
 - [cc00b39](https://github.com/fabulator/eslint-config-fabulator/commit/cc00b399a3254386461ed0d368b8c6ab8cc0643b) Disable unicorn rules (#252)
