@@ -1,6 +1,10 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.0.3 (2026-11-30)
+### Fixed
+- [38a49a3](https://github.com/fabulator/eslint-config-fabulator/commit/38a49a35a8cec1f40f77db33d89162b4824e48c1) Disable unicorn rules (#251)
+
 ## v7.0.2 (2026-11-30)
 ### Fixed
 - [87d7b63](https://github.com/fabulator/eslint-config-fabulator/commit/87d7b63f4089706b0f96f2d66fc4f96ac8bc2342) Disable unicorn rules (#250)
