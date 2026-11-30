@@ -110,6 +110,8 @@ const config = defineConfig([
       'unicorn/no-for-each': 'off',
       'unicorn/prefer-object-iterable-methods': 'off',
       'unicorn/prefer-combined-guards': 'off',
+      'unicorn/prefer-module': 'off',
+      'unicorn/no-incorrect-template-string-interpolation': 'off',
     },
   },
   {
