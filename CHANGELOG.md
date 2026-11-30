@@ -1,6 +1,10 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.0.1 (2026-11-30)
+### Fixed
+- [4c060d6](https://github.com/fabulator/eslint-config-fabulator/commit/4c060d6c0ba330008adc1b65d4337c7edea62220) Disable unicorn rule unicorn/no-await-expression (#249)
+
 ## v7.0.0 (2026-11-24)
 ### Changed
 - [8bea450](https://github.com/fabulator/eslint-config-fabulator/commit/8bea450257b43d720a863cc94087c1f4d15bf818) BREAKING Stricter rules, unicorn instead of array-func, disable comments require description (#248)
