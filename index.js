@@ -138,8 +138,8 @@ const config = defineConfig([
       'no-irregular-whitespace': 'off',
       'no-console': 'error',
       'no-unused-vars': ['error', UNUSED_VARS_OPTIONS],
-      // `== null` checks both `null` and `undefined` at once.
-      eqeqeq: ['error', 'always', { null: 'ignore' }],
+      // `smart` allows `== null` (checks both `null` and `undefined`), `typeof` and literal comparisons.
+      eqeqeq: ['error', 'smart'],
       'no-nested-ternary': 'error',
       'no-param-reassign': 'error',
       'object-shorthand': 'error',
