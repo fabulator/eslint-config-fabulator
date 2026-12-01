@@ -1,6 +1,28 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.1.0 (2026-12-01)
+### Changed
+- [5a1a0fd](https://github.com/fabulator/eslint-config-fabulator/commit/5a1a0fd0485dd565560b3085f8e8a7100d4d0714) Relax eqeqeq, nullish coalescing, process exit and boundary types rules (#254)
+
+* Changed: Relax eqeqeq, nullish coalescing, process exit and boundary types rules
+
+- eqeqeq ignores comparisons with null (`== null` checks null and undefined)
+- disable @typescript-eslint/prefer-nullish-coalescing
+- disable unicorn/no-process-exit (servers exit on shutdown signals)
+- disable @typescript-eslint/explicit-module-boundary-types
+- disable no-unsafe-argument and no-unsafe-assignment in test files (expect matchers return any)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+* Changed: Use smart mode for eqeqeq
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+---------
+
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## v7.0.5 (2026-11-30)
 ### Fixed
 - [26c9fa6](https://github.com/fabulator/eslint-config-fabulator/commit/26c9fa6781aa8449b906a1024260ab697b975448) Disable unicorn rules prefer-https and text-encoding-identifier-case (#253)
