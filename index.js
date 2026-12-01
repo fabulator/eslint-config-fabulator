@@ -122,6 +122,8 @@ const config = defineConfig([
       'unicorn/no-return-array-push': 'off',
       'unicorn/require-array-sort-compare': 'off',
       'unicorn/no-negated-array-predicate': 'off',
+      // Servers and workers legitimately exit on shutdown signals or fatal startup errors.
+      'unicorn/no-process-exit': 'off',
       // `http://` URIs are often identifiers, not links (XML namespaces, schema URIs) – the autofix
       // rewrites them to `https://` and breaks the output.
       'unicorn/prefer-https': 'off',
@@ -136,7 +138,8 @@ const config = defineConfig([
       'no-irregular-whitespace': 'off',
       'no-console': 'error',
       'no-unused-vars': ['error', UNUSED_VARS_OPTIONS],
-      eqeqeq: ['error', 'always'],
+      // `== null` checks both `null` and `undefined` at once.
+      eqeqeq: ['error', 'always', { null: 'ignore' }],
       'no-nested-ternary': 'error',
       'no-param-reassign': 'error',
       'object-shorthand': 'error',
@@ -262,10 +265,18 @@ const config = defineConfig([
       '@typescript-eslint/prefer-optional-chain': 'error',
       '@typescript-eslint/consistent-type-exports': 'error',
       '@typescript-eslint/consistent-type-imports': 'error',
-      // Explicit signatures let readers (and AI agents) understand a module without its implementation.
-      '@typescript-eslint/explicit-module-boundary-types': 'error',
+      // `||` fallbacks for falsy values (`''`, `0`) are often intended; `??` is not always the safer choice.
+      '@typescript-eslint/prefer-nullish-coalescing': 'off',
       '@typescript-eslint/no-import-type-side-effects': 'error',
       '@typescript-eslint/switch-exhaustiveness-check': 'error',
+    },
+  },
+  {
+    // `expect.any()`, `expect.objectContaining()` and similar matchers return `any`.
+    files: TEST_FILES,
+    rules: {
+      '@typescript-eslint/no-unsafe-argument': 'off',
+      '@typescript-eslint/no-unsafe-assignment': 'off',
     },
   },
   {
