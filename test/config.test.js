@@ -34,7 +34,6 @@ const EXPECTED_RULES = {
     '@eslint-community/eslint-comments/no-restricted-disable',
     '@eslint-community/eslint-comments/require-description',
     '@typescript-eslint/consistent-type-imports',
-    '@typescript-eslint/explicit-module-boundary-types',
     '@typescript-eslint/no-non-null-assertion',
     '@typescript-eslint/no-unused-vars',
     '@typescript-eslint/switch-exhaustiveness-check',
