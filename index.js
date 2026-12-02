@@ -122,6 +122,9 @@ const config = defineConfig([
       'unicorn/no-return-array-push': 'off',
       'unicorn/require-array-sort-compare': 'off',
       'unicorn/no-negated-array-predicate': 'off',
+      'unicorn/prefer-logical-operator-over-ternary': 'off',
+      'unicorn/prefer-simple-condition-first': 'off',
+      'unicorn/prefer-includes-over-repeated-comparisons': 'off',
       // Servers and workers legitimately exit on shutdown signals or fatal startup errors.
       'unicorn/no-process-exit': 'off',
       // `http://` URIs are often identifiers, not links (XML namespaces, schema URIs) – the autofix
