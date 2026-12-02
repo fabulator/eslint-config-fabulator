@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v7.2.0 (2026-12-02)
+### Changed
+- [00b2d89](https://github.com/fabulator/eslint-config-fabulator/commit/00b2d89522eddc29e5886f82d320974c293f59cd) Disable unicorn rules prefer-logical-operator-over-ternary, prefer-simple-condition-first and prefer-includes-over-repeated-comparisons (#255)
+
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## v7.1.0 (2026-12-01)
 ### Changed
 - [5a1a0fd](https://github.com/fabulator/eslint-config-fabulator/commit/5a1a0fd0485dd565560b3085f8e8a7100d4d0714) Relax eqeqeq, nullish coalescing, process exit and boundary types rules (#254)
